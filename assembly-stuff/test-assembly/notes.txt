@@ -1,0 +1,16 @@
+
+
+
+
+
+when making a string you can use:
+
+mov qword [<location>], 0x<exact bytes> # This wont show up in strings
+mov qword [<location>], "<string>" # This will show up in strings
+or just use variables stated below
+
+
+for data:
+section .data
+<var name> db <text> # will show up fully in strings
+<var name> equ $-<var name> # gets the length of a string

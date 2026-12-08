@@ -4,8 +4,13 @@ section .text
 _start:
 	mov rax, 1
 	mov rdi, 1
-	mov rsi, message 
-	mov rdx, len
+	lea rsi, [rsp-0x40]
+	mov rbx, "This is "
+	mov qword [rsi], rbx
+	mov rbx, "a test"
+	mov qword [rsi+0x8], rbx
+	mov byte [rsi+0xe], 0xa
+	mov rdx, 0xf
 	syscall
 
 	mov rax, 60
