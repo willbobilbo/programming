@@ -1,0 +1,2 @@
+GooseCTF{0h_As5emb1y_l4nGu4gE}
+length = 30 characters
