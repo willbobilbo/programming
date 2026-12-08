@@ -19,31 +19,31 @@ _start:
 menu_1:
 	mov rsi, msg1
 	mov rdx, msg1_len
-	mov byte [rsp-0x40], 'T'
+	mov byte [rsp-0x40], 0x47
 	call print
 	ret
 menu_2:
 	mov rsi, msg2
 	mov rdx, msg2_len
-	mov byte [rsp-0x3f], 'e'
+	mov byte [rsp-0x40], 0x6f
 	call print
 	ret
 menu_3:
 	mov rsi, msg3
 	mov rdx, msg3_len
-	mov byte [rsp-0x3e], 's'
+	mov byte [rsp-0x40], 0x6f
 	call print
 	ret
 menu_4:
 	mov rsi, msg4
 	mov rdx, msg4_len
-	mov byte [rsp-0x3d], 't'
+	mov byte [rsp-0x40], 0x73
 	call print
 	ret
 menu_5:
 	mov rsi, msg5
 	mov rdx, msg5_len
-	mov byte [rsp-0x3c], 0xa
+	mov byte [rsp-0x3f], 0xa
 	call print
 	ret
 print:
