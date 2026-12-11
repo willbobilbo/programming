@@ -21,25 +21,25 @@ Disassembly of section .text:
   401041:	48 31 db             	xor    rbx,rbx
   401044:	e8 70 00 00 00       	call   0x4010b9
   401049:	e8 d7 01 00 00       	call   0x401225
-  40104e:	e8 3a 02 00 00       	call   0x40128d
-  401053:	e8 95 00 00 00       	call   0x4010ed
-  401058:	e8 f8 00 00 00       	call   0x401155
+  40104e:	e8 36 01 00 00       	call   0x401189
+  401053:	e8 fd 00 00 00       	call   0x401155
+  401058:	e8 7a 01 00 00       	call   0x4011d7
   40105d:	e8 dd 01 00 00       	call   0x40123f
-  401062:	e8 a0 00 00 00       	call   0x401107
-  401067:	e8 37 01 00 00       	call   0x4011a3
+  401062:	e8 6c 00 00 00       	call   0x4010d3
+  401067:	e8 9b 00 00 00       	call   0x401107
   40106c:	e8 4c 01 00 00       	call   0x4011bd
   401071:	e8 5e 02 00 00       	call   0x4012d4
-  401076:	e8 5c 01 00 00       	call   0x4011d7
-  40107b:	e8 53 00 00 00       	call   0x4010d3
-  401080:	e8 6c 01 00 00       	call   0x4011f1
-  401085:	e8 1d 02 00 00       	call   0x4012a7
-  40108a:	e8 e0 00 00 00       	call   0x40116f
-  40108f:	e8 8d 00 00 00       	call   0x401121
-  401094:	e8 a2 00 00 00       	call   0x40113b
-  401099:	e8 eb 00 00 00       	call   0x401189
+  401076:	e8 f8 01 00 00       	call   0x401273
+  40107b:	e8 bb 00 00 00       	call   0x40113b
+  401080:	e8 08 02 00 00       	call   0x40128d
+  401085:	e8 19 01 00 00       	call   0x4011a3
+  40108a:	e8 62 01 00 00       	call   0x4011f1
+  40108f:	e8 59 00 00 00       	call   0x4010ed
+  401094:	e8 d6 00 00 00       	call   0x40116f
+  401099:	e8 bb 01 00 00       	call   0x401259
   40109e:	e8 68 01 00 00       	call   0x40120b
-  4010a3:	e8 b1 01 00 00       	call   0x401259
-  4010a8:	e8 c6 01 00 00       	call   0x401273
+  4010a3:	e8 ff 01 00 00       	call   0x4012a7
+  4010a8:	e8 74 00 00 00       	call   0x401121
   4010ad:	b8 3c 00 00 00       	mov    eax,0x3c
   4010b2:	bf 00 00 00 00       	mov    edi,0x0
   4010b7:	0f 05                	syscall
@@ -49,58 +49,58 @@ Disassembly of section .text:
   4010c8:	c6 44 24 c1 30       	mov    BYTE PTR [rsp-0x3f],0x30
   4010cd:	e8 ef 01 00 00       	call   0x4012c1
   4010d2:	c3                   	ret
-  4010d3:	48 be 02 20 40 00 00 	movabs rsi,0x402002
+  4010d3:	48 be 06 20 40 00 00 	movabs rsi,0x402006
   4010da:	00 00 00 
   4010dd:	ba 02 00 00 00       	mov    edx,0x2
-  4010e2:	c6 44 24 c2 68       	mov    BYTE PTR [rsp-0x3e],0x68
+  4010e2:	c6 44 24 c4 41       	mov    BYTE PTR [rsp-0x3c],0x41
   4010e7:	e8 d5 01 00 00       	call   0x4012c1
   4010ec:	c3                   	ret
-  4010ed:	48 be 04 20 40 00 00 	movabs rsi,0x402004
+  4010ed:	48 be 08 20 40 00 00 	movabs rsi,0x402008
   4010f4:	00 00 00 
   4010f7:	ba 02 00 00 00       	mov    edx,0x2
-  4010fc:	c6 44 24 c3 5f       	mov    BYTE PTR [rsp-0x3d],0x5f
+  4010fc:	c6 44 24 c5 73       	mov    BYTE PTR [rsp-0x3b],0x73
   401101:	e8 bb 01 00 00       	call   0x4012c1
   401106:	c3                   	ret
-  401107:	48 be 06 20 40 00 00 	movabs rsi,0x402006
+  401107:	48 be 12 20 40 00 00 	movabs rsi,0x402012
   40110e:	00 00 00 
-  401111:	ba 02 00 00 00       	mov    edx,0x2
-  401116:	c6 44 24 c4 41       	mov    BYTE PTR [rsp-0x3c],0x41
+  401111:	ba 03 00 00 00       	mov    edx,0x3
+  401116:	c6 44 24 ca 31       	mov    BYTE PTR [rsp-0x36],0x31
   40111b:	e8 a1 01 00 00       	call   0x4012c1
   401120:	c3                   	ret
-  401121:	48 be 08 20 40 00 00 	movabs rsi,0x402008
+  401121:	48 be 2a 20 40 00 00 	movabs rsi,0x40202a
   401128:	00 00 00 
-  40112b:	ba 02 00 00 00       	mov    edx,0x2
-  401130:	c6 44 24 c5 73       	mov    BYTE PTR [rsp-0x3b],0x73
+  40112b:	ba 03 00 00 00       	mov    edx,0x3
+  401130:	c6 44 24 d2 34       	mov    BYTE PTR [rsp-0x2e],0x34
   401135:	e8 87 01 00 00       	call   0x4012c1
   40113a:	c3                   	ret
-  40113b:	48 be 0a 20 40 00 00 	movabs rsi,0x40200a
+  40113b:	48 be 02 20 40 00 00 	movabs rsi,0x402002
   401142:	00 00 00 
   401145:	ba 02 00 00 00       	mov    edx,0x2
-  40114a:	c6 44 24 c6 35       	mov    BYTE PTR [rsp-0x3a],0x35
+  40114a:	c6 44 24 c2 68       	mov    BYTE PTR [rsp-0x3e],0x68
   40114f:	e8 6d 01 00 00       	call   0x4012c1
   401154:	c3                   	ret
-  401155:	48 be 0c 20 40 00 00 	movabs rsi,0x40200c
+  401155:	48 be 04 20 40 00 00 	movabs rsi,0x402004
   40115c:	00 00 00 
   40115f:	ba 02 00 00 00       	mov    edx,0x2
-  401164:	c6 44 24 c7 65       	mov    BYTE PTR [rsp-0x39],0x65
+  401164:	c6 44 24 c3 5f       	mov    BYTE PTR [rsp-0x3d],0x5f
   401169:	e8 53 01 00 00       	call   0x4012c1
   40116e:	c3                   	ret
-  40116f:	48 be 0e 20 40 00 00 	movabs rsi,0x40200e
+  40116f:	48 be 0a 20 40 00 00 	movabs rsi,0x40200a
   401176:	00 00 00 
   401179:	ba 02 00 00 00       	mov    edx,0x2
-  40117e:	c6 44 24 c8 6d       	mov    BYTE PTR [rsp-0x38],0x6d
+  40117e:	c6 44 24 c6 35       	mov    BYTE PTR [rsp-0x3a],0x35
   401183:	e8 39 01 00 00       	call   0x4012c1
   401188:	c3                   	ret
-  401189:	48 be 10 20 40 00 00 	movabs rsi,0x402010
+  401189:	48 be 2d 20 40 00 00 	movabs rsi,0x40202d
   401190:	00 00 00 
-  401193:	ba 02 00 00 00       	mov    edx,0x2
-  401198:	c6 44 24 c9 62       	mov    BYTE PTR [rsp-0x37],0x62
+  401193:	ba 03 00 00 00       	mov    edx,0x3
+  401198:	c6 44 24 d3 67       	mov    BYTE PTR [rsp-0x2d],0x67
   40119d:	e8 1f 01 00 00       	call   0x4012c1
   4011a2:	c3                   	ret
-  4011a3:	48 be 12 20 40 00 00 	movabs rsi,0x402012
+  4011a3:	48 be 30 20 40 00 00 	movabs rsi,0x402030
   4011aa:	00 00 00 
   4011ad:	ba 03 00 00 00       	mov    edx,0x3
-  4011b2:	c6 44 24 ca 31       	mov    BYTE PTR [rsp-0x36],0x31
+  4011b2:	c6 44 24 d4 45       	mov    BYTE PTR [rsp-0x2c],0x45
   4011b7:	e8 05 01 00 00       	call   0x4012c1
   4011bc:	c3                   	ret
   4011bd:	48 be 15 20 40 00 00 	movabs rsi,0x402015
@@ -109,16 +109,16 @@ Disassembly of section .text:
   4011cc:	c6 44 24 cb 79       	mov    BYTE PTR [rsp-0x35],0x79
   4011d1:	e8 eb 00 00 00       	call   0x4012c1
   4011d6:	c3                   	ret
-  4011d7:	48 be 18 20 40 00 00 	movabs rsi,0x402018
+  4011d7:	48 be 0c 20 40 00 00 	movabs rsi,0x40200c
   4011de:	00 00 00 
-  4011e1:	ba 03 00 00 00       	mov    edx,0x3
-  4011e6:	c6 44 24 cc 5f       	mov    BYTE PTR [rsp-0x34],0x5f
+  4011e1:	ba 02 00 00 00       	mov    edx,0x2
+  4011e6:	c6 44 24 c7 65       	mov    BYTE PTR [rsp-0x39],0x65
   4011eb:	e8 d1 00 00 00       	call   0x4012c1
   4011f0:	c3                   	ret
-  4011f1:	48 be 1b 20 40 00 00 	movabs rsi,0x40201b
+  4011f1:	48 be 0e 20 40 00 00 	movabs rsi,0x40200e
   4011f8:	00 00 00 
-  4011fb:	ba 03 00 00 00       	mov    edx,0x3
-  401200:	c6 44 24 cd 6c       	mov    BYTE PTR [rsp-0x33],0x6c
+  4011fb:	ba 02 00 00 00       	mov    edx,0x2
+  401200:	c6 44 24 c8 6d       	mov    BYTE PTR [rsp-0x38],0x6d
   401205:	e8 b7 00 00 00       	call   0x4012c1
   40120a:	c3                   	ret
   40120b:	48 be 1e 20 40 00 00 	movabs rsi,0x40201e
@@ -139,28 +139,28 @@ Disassembly of section .text:
   40124e:	c6 44 24 d0 47       	mov    BYTE PTR [rsp-0x30],0x47
   401253:	e8 69 00 00 00       	call   0x4012c1
   401258:	c3                   	ret
-  401259:	48 be 27 20 40 00 00 	movabs rsi,0x402027
+  401259:	48 be 10 20 40 00 00 	movabs rsi,0x402010
   401260:	00 00 00 
-  401263:	ba 03 00 00 00       	mov    edx,0x3
-  401268:	c6 44 24 d1 75       	mov    BYTE PTR [rsp-0x2f],0x75
+  401263:	ba 02 00 00 00       	mov    edx,0x2
+  401268:	c6 44 24 c9 62       	mov    BYTE PTR [rsp-0x37],0x62
   40126d:	e8 4f 00 00 00       	call   0x4012c1
   401272:	c3                   	ret
-  401273:	48 be 2a 20 40 00 00 	movabs rsi,0x40202a
+  401273:	48 be 18 20 40 00 00 	movabs rsi,0x402018
   40127a:	00 00 00 
   40127d:	ba 03 00 00 00       	mov    edx,0x3
-  401282:	c6 44 24 d2 34       	mov    BYTE PTR [rsp-0x2e],0x34
+  401282:	c6 44 24 cc 5f       	mov    BYTE PTR [rsp-0x34],0x5f
   401287:	e8 35 00 00 00       	call   0x4012c1
   40128c:	c3                   	ret
-  40128d:	48 be 2d 20 40 00 00 	movabs rsi,0x40202d
+  40128d:	48 be 1b 20 40 00 00 	movabs rsi,0x40201b
   401294:	00 00 00 
   401297:	ba 03 00 00 00       	mov    edx,0x3
-  40129c:	c6 44 24 d3 67       	mov    BYTE PTR [rsp-0x2d],0x67
+  40129c:	c6 44 24 cd 6c       	mov    BYTE PTR [rsp-0x33],0x6c
   4012a1:	e8 1b 00 00 00       	call   0x4012c1
   4012a6:	c3                   	ret
-  4012a7:	48 be 30 20 40 00 00 	movabs rsi,0x402030
+  4012a7:	48 be 27 20 40 00 00 	movabs rsi,0x402027
   4012ae:	00 00 00 
   4012b1:	ba 03 00 00 00       	mov    edx,0x3
-  4012b6:	c6 44 24 d4 45       	mov    BYTE PTR [rsp-0x2c],0x45
+  4012b6:	c6 44 24 d1 75       	mov    BYTE PTR [rsp-0x2f],0x75
   4012bb:	e8 01 00 00 00       	call   0x4012c1
   4012c0:	c3                   	ret
   4012c1:	b8 01 00 00 00       	mov    eax,0x1

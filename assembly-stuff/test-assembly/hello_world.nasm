@@ -44,18 +44,6 @@ menu_1:
 	mov byte [rsp-0x3f], 0x30
 	call print
 	ret
-menu_2:
-	mov rsi, msg2
-	mov rdx, msg2_len
-	mov byte [rsp-0x3e], 0x68
-	call print
-	ret
-menu_3:
-	mov rsi, msg3
-	mov rdx, msg3_len
-	mov byte [rsp-0x3d], 0x5f
-	call print
-	ret
 menu_4:
 	mov rsi, msg4
 	mov rdx, msg4_len
@@ -68,10 +56,52 @@ menu_5:
 	mov byte [rsp-0x3b], 0x73
 	call print
 	ret
+menu_10:
+	mov rsi, msg10
+	mov rdx, msg10_len
+	mov byte [rsp-0x36], 0x31
+	call print
+	ret
+menu_18:
+	mov rsi, msg18
+	mov rdx, msg18_len
+	mov byte [rsp-0x2e], 0x34
+	call print
+	ret
+menu_2:
+	mov rsi, msg2
+	mov rdx, msg2_len
+	mov byte [rsp-0x3e], 0x68
+	call print
+	ret
+menu_3:
+	mov rsi, msg3
+	mov rdx, msg3_len
+	mov byte [rsp-0x3d], 0x5f
+	call print
+	ret
 menu_6:
 	mov rsi, msg6
 	mov rdx, msg6_len
 	mov byte [rsp-0x3a], 0x35
+	call print
+	ret
+menu_19:
+	mov rsi, msg19
+	mov rdx, msg19_len
+	mov byte [rsp-0x2d], 0x67
+	call print
+	ret
+menu_20:
+	mov rsi, msg20
+	mov rdx, msg20_len
+	mov byte [rsp-0x2c], 0x45
+	call print
+	ret
+menu_11:
+	mov rsi, msg11
+	mov rdx, msg11_len
+	mov byte [rsp-0x35], 0x79
 	call print
 	ret
 menu_7:
@@ -84,36 +114,6 @@ menu_8:
 	mov rsi, msg8
 	mov rdx, msg8_len
 	mov byte [rsp-0x38], 0x6d
-	call print
-	ret
-menu_9:
-	mov rsi, msg9
-	mov rdx, msg9_len
-	mov byte [rsp-0x37], 0x62
-	call print
-	ret
-menu_10:
-	mov rsi, msg10
-	mov rdx, msg10_len
-	mov byte [rsp-0x36], 0x31
-	call print
-	ret
-menu_11:
-	mov rsi, msg11
-	mov rdx, msg11_len
-	mov byte [rsp-0x35], 0x79
-	call print
-	ret
-menu_12:
-	mov rsi, msg12
-	mov rdx, msg12_len
-	mov byte [rsp-0x34], 0x5f
-	call print
-	ret
-menu_13:
-	mov rsi, msg13
-	mov rdx, msg13_len
-	mov byte [rsp-0x33], 0x6c
 	call print
 	ret
 menu_14:
@@ -134,28 +134,28 @@ menu_16:
 	mov byte [rsp-0x30], 0x47
 	call print
 	ret
+menu_9:
+	mov rsi, msg9
+	mov rdx, msg9_len
+	mov byte [rsp-0x37], 0x62
+	call print
+	ret
+menu_12:
+	mov rsi, msg12
+	mov rdx, msg12_len
+	mov byte [rsp-0x34], 0x5f
+	call print
+	ret
+menu_13:
+	mov rsi, msg13
+	mov rdx, msg13_len
+	mov byte [rsp-0x33], 0x6c
+	call print
+	ret
 menu_17:
 	mov rsi, msg17
 	mov rdx, msg17_len
 	mov byte [rsp-0x2f], 0x75
-	call print
-	ret
-menu_18:
-	mov rsi, msg18
-	mov rdx, msg18_len
-	mov byte [rsp-0x2e], 0x34
-	call print
-	ret
-menu_19:
-	mov rsi, msg19
-	mov rdx, msg19_len
-	mov byte [rsp-0x2d], 0x67
-	call print
-	ret
-menu_20:
-	mov rsi, msg20
-	mov rdx, msg20_len
-	mov byte [rsp-0x2c], 0x45
 	call print
 	ret
 print:
